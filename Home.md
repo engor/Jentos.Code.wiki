@@ -42,7 +42,7 @@ Im* proved CodeTree with icons and class/function members.
 * Shows variable's info when hold Ctrl and mouse over.
 
 ### Themes
-And* roid Studio, dark.
+* Android Studio, dark.
 * Qt Creator, light.
 * Netbeans ,light, is default.
 * Also monkey's docs have dark style when current theme is Android Studio (need to restart app).
