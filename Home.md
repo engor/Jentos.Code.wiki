@@ -1,5 +1,5 @@
 ## About
-Jentos IDE is a powerfull and free code editor for Monkey programming language.
+Jentos IDE is a powerfull and free code editor for Monkey/Cerberus programming language.
 Based on original Ted v1.17.
 
 ## Features
